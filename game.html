@@ -15247,6 +15247,15 @@ button,.opt-btn,.hub-card{touch-action:manipulation}
 .dock-foot{flex-wrap:nowrap}.dock-foot .b8-export{flex:0 0 auto;margin-left:auto;white-space:nowrap}.dock-foot #rs-dock-hint{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 </style>
 
+<style>
+/* 第十二批：选项不遮挡正文——取消 sticky 贴底浮层，选项在正文后流式排布，
+   正文可完整滚动看完再选；输入 dock 仍是页底 flex 占位（不浮盖正文），键盘弹起时压缩。 */
+.turn-opts,#rs-stream-inner .turn:last-child .turn-opts{position:static!important;bottom:auto!important;z-index:auto!important;background:none!important;padding:10px 0 6px!important}
+#rs-game .stream{padding-bottom:18px;scroll-padding-bottom:18px}
+#rs-game .dock{position:relative!important;flex-shrink:0}
+.rs-to-bottom{bottom:calc(204px + env(safe-area-inset-bottom,0px))!important}
+#rs-game.rs-kb-open .rs-to-bottom{display:none!important}
+</style>
 </body>
 </html>
 

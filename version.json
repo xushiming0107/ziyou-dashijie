@@ -1,7 +1,7 @@
 {
-  "version": "1.11",
-  "batch": 11,
+  "version": "1.12",
+  "batch": 12,
   "file": "game.html",
-  "sha256": "9f5a69fd64f90ace4880d5347f20267934c648138590a76defe3ae4c2a476a24",
-  "size": 1353090
+  "sha256": "a91bf45be2c276f9149a4f3f339311193b312955134413db1bffe4c10fab86e8",
+  "size": 1353784
 }
